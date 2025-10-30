@@ -47,6 +47,7 @@ main {
   gap: 24px;
   padding: 16px 16px 40px 16px;
   text-align: center;
+  box-shadow: 10px 10px 15px  rgba(0, 0, 0, 0.08);
 }
 
 img {
